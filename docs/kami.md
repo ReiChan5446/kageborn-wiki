@@ -1,5 +1,7 @@
 # Kami and divine blessings
 
+![Kageborn landscape](assets/landscapes/iwayama.webp){ .kb-banner }
+
 *Planned system.*
 
 The four fictional patron Kami represent nature and its many possibilities: Hono (Fire), Nami (Water), Kaze (Wind) and Iwa (Earth). Their names are working lore names. No patron is inherently good or evil.

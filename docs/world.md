@@ -1,5 +1,7 @@
 # World and travel
 
+![Kageborn landscape](assets/landscapes/wilderness.webp){ .kb-banner }
+
 The world is explored on a discrete grid. Move between tiles, read your coordinates and use the world overview to orient yourself. Nearby players appear within your available vision; you cannot see every player across the world.
 
 ## Village boundaries

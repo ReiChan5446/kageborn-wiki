@@ -1,5 +1,7 @@
 # The Four Villages
 
+![Kageborn landscape](assets/landscapes/kazan.webp){ .kb-banner }
+
 | Village | Element | Patron (working name) |
 | --- | --- | --- |
 | Kazan | Fire | Hono |
@@ -23,3 +25,29 @@ These cultural descriptions are worldbuilding, not a guarantee that every descri
 
 ## Citizenship
 Your village does not restrict your first element. Matching patron traditions are intended to improve elemental training. Own and allied villages provide protected areas; neutral and enemy villages restrict entry and visibility. Changing citizenship is intended to involve leaving your current affiliation and approaching the destination village as a rogue. Recruitment procedures are not finalized.
+
+## Village concept art
+
+### Kazan
+
+![Kazan concept layout](assets/maps/kazan.png)
+
+*Concept artwork; not a current world map.*
+
+### Mizumi
+
+![Mizumi concept layout](assets/maps/mizumi.png)
+
+*Concept artwork; not a current world map.*
+
+### Kazehara
+
+![Kazehara concept layout](assets/maps/kazehara.png)
+
+*Concept artwork; not a current world map.*
+
+### Iwayama
+
+![Iwayama concept layout](assets/maps/iwayama.png)
+
+*Concept artwork; not a current world map.*

@@ -3,41 +3,51 @@ site_description: Official player knowledge base — development edition
 theme:
   name: material
   palette:
-    - scheme: default
-      primary: deep purple
-      accent: amber
-      toggle:
-        icon: material/weather-night
-        name: Switch to dark mode
-    - scheme: slate
-      primary: deep purple
-      accent: amber
-      toggle:
-        icon: material/weather-sunny
-        name: Switch to light mode
+  - scheme: default
+    primary: custom
+    accent: amber
+    toggle:
+      icon: material/weather-night
+      name: Switch to dark mode
+  - scheme: slate
+    primary: custom
+    accent: amber
+    toggle:
+      icon: material/weather-sunny
+      name: Switch to light mode
   features:
-    - navigation.sections
-    - navigation.top
-    - search.suggest
+  - navigation.sections
+  - navigation.top
+  - search.suggest
+  logo: assets/branding/kageborn-logo.png
+  favicon: assets/elements/fire.png
+  font:
+    text: Noto Sans
+    code: Roboto Mono
 plugins:
-  - search
+- search
 markdown_extensions:
-  - admonition
-  - tables
+- admonition
+- tables
+- attr_list
+- md_in_html
 nav:
-  - Home: index.md
-  - Getting started: getting-started.md
-  - World lore: lore.md
-  - Four Villages: villages.md
-  - World and travel: world.md
-  - Elemental mastery: elements.md
-  - Combat and loadouts: combat.md
-  - Starter techniques: techniques.md
-  - Training and progression: progression.md
-  - PvP and defeat: pvp.md
-  - Kami and blessings: kami.md
-  - Community and rogues: community.md
-  - Economy and professions: economy.md
-  - World bosses: events.md
-  - Fair play: rules.md
-  - FAQ: faq.md
+- Home: index.md
+- Getting started: getting-started.md
+- World lore: lore.md
+- Four Villages: villages.md
+- World and travel: world.md
+- Elemental mastery: elements.md
+- Combat and loadouts: combat.md
+- Starter techniques: techniques.md
+- Training and progression: progression.md
+- PvP and defeat: pvp.md
+- Kami and blessings: kami.md
+- Community and rogues: community.md
+- Economy and professions: economy.md
+- World bosses: events.md
+- Fair play: rules.md
+- FAQ: faq.md
+site_url: https://reichan5446.github.io/kageborn-wiki/
+extra_css:
+- stylesheets/kageborn.css

@@ -1,5 +1,7 @@
 # The Age of the Four
 
+![Kageborn landscape](assets/landscapes/mizumi.webp){ .kb-banner }
+
 Long before the founding villages, humanity lived at the mercy of wildfires, floods, earthquakes and great winds. In time, people discovered spirits within these forces and came to call the greater spirits Kami.
 
 Rather than conquering nature, early practitioners learned to harmonize with it through meditation, discipline and devotion. This practice became known as **Resonance**.

@@ -1,5 +1,7 @@
 # Combat and loadouts
 
+![Kageborn landscape](assets/landscapes/kazehara.webp){ .kb-banner }
+
 *Approved design; implementation and release balance are not verified here.*
 
 Combat is automatic and turn-based. Your preparation determines which techniques your character attempts. Speed influences action order. Techniques may require Chakra or Stamina and may have cooldowns or conditions. If no equipped technique can be used, Basic Strike provides a fallback.
