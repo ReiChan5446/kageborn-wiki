@@ -51,3 +51,5 @@ nav:
 site_url: https://reichan5446.github.io/kageborn-wiki/
 extra_css:
 - stylesheets/kageborn.css
+extra_javascript:
+- javascripts/catalogue.js
