@@ -4,52 +4,78 @@
 
 C = Chakra; S = Stamina; D = base damage; B = barrier; H = healing; r = rounds. CD is the number of subsequent personal actions skipped before reuse. Actual outcomes depend on combat attributes.
 
-<div class="kb-catalog" data-catalog>
-<div class="kb-filters">
-<label>Search techniques <input type="search" data-search placeholder="Search name or effect…"></label>
-<div class="kb-element-filter" role="group" aria-label="Element">
-<button type="button" data-element="All" aria-pressed="true">All elements</button>
-<button type="button" data-element="Fire" aria-pressed="false"><img src="../assets/elements/fire.png" alt="">Fire</button>
-<button type="button" data-element="Water" aria-pressed="false"><img src="../assets/elements/water.png" alt="">Water</button>
-<button type="button" data-element="Wind" aria-pressed="false"><img src="../assets/elements/wind.png" alt="">Wind</button>
-<button type="button" data-element="Earth" aria-pressed="false"><img src="../assets/elements/earth.png" alt="">Earth</button>
-</div><div class="kb-selects"><label>Path <select data-path><option>All</option><option>Offense</option><option>Defense</option><option>Utility</option></select></label><label>Resource <select data-resource><option>All</option><option>Chakra</option><option>Stamina</option></select></label><button type="button" data-reset>Clear filters</button></div><p data-count aria-live="polite">36 techniques</p></div><div class="kb-catalog-grid">
-<article class="kb-tech" data-entry data-element="Fire" data-path="Offense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/fire.png" alt=""><div><strong>Ember Dart</strong><small>Fire · Offense</small></div></div><p>D15</p><div class="kb-tech-meta"><span>10 Chakra</span><span>Cooldown: 0</span></div></article>
-<article class="kb-tech" data-entry data-element="Fire" data-path="Offense" data-resource="Stamina"><div class="kb-tech-head"><img src="../assets/elements/fire.png" alt=""><div><strong>Cinder Slash</strong><small>Fire · Offense</small></div></div><p>D18 physical</p><div class="kb-tech-meta"><span>12 Stamina</span><span>Cooldown: 1</span></div></article>
-<article class="kb-tech" data-entry data-element="Fire" data-path="Offense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/fire.png" alt=""><div><strong>Ash Fang</strong><small>Fire · Offense</small></div></div><p>D12 + Burn D3 each round ×2</p><div class="kb-tech-meta"><span>14 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Fire" data-path="Defense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/fire.png" alt=""><div><strong>Ember Ward</strong><small>Fire · Defense</small></div></div><p>B12</p><div class="kb-tech-meta"><span>10 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Fire" data-path="Defense" data-resource="Stamina"><div class="kb-tech-head"><img src="../assets/elements/fire.png" alt=""><div><strong>Coal Stance</strong><small>Fire · Defense</small></div></div><p>+20% Defense 2r</p><div class="kb-tech-meta"><span>10 Stamina</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Fire" data-path="Defense" data-resource="Stamina"><div class="kb-tech-head"><img src="../assets/elements/fire.png" alt=""><div><strong>Searing Parry</strong><small>Fire · Defense</small></div></div><p>D8 + B6</p><div class="kb-tech-meta"><span>12 Stamina</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Fire" data-path="Utility" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/fire.png" alt=""><div><strong>Kindle</strong><small>Fire · Utility</small></div></div><p>+20% Offense 2r</p><div class="kb-tech-meta"><span>10 Chakra</span><span>Cooldown: 3</span></div></article>
-<article class="kb-tech" data-entry data-element="Fire" data-path="Utility" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/fire.png" alt=""><div><strong>Hearth Breath</strong><small>Fire · Utility</small></div></div><p>Restore 12 Stamina</p><div class="kb-tech-meta"><span>8 Chakra</span><span>Cooldown: 3</span></div></article>
-<article class="kb-tech" data-entry data-element="Fire" data-path="Utility" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/fire.png" alt=""><div><strong>Ash Haze</strong><small>Fire · Utility</small></div></div><p>Enemy -15% Accuracy 2r</p><div class="kb-tech-meta"><span>10 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Water" data-path="Offense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/water.png" alt=""><div><strong>Ripple Lash</strong><small>Water · Offense</small></div></div><p>D14</p><div class="kb-tech-meta"><span>9 Chakra</span><span>Cooldown: 0</span></div></article>
-<article class="kb-tech" data-entry data-element="Water" data-path="Offense" data-resource="Stamina"><div class="kb-tech-head"><img src="../assets/elements/water.png" alt=""><div><strong>Torrent Fist</strong><small>Water · Offense</small></div></div><p>D18 physical</p><div class="kb-tech-meta"><span>12 Stamina</span><span>Cooldown: 1</span></div></article>
-<article class="kb-tech" data-entry data-element="Water" data-path="Offense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/water.png" alt=""><div><strong>Cold Current</strong><small>Water · Offense</small></div></div><p>D12 + enemy -20% Speed 2r</p><div class="kb-tech-meta"><span>14 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Water" data-path="Defense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/water.png" alt=""><div><strong>Tidal Guard</strong><small>Water · Defense</small></div></div><p>B14</p><div class="kb-tech-meta"><span>12 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Water" data-path="Defense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/water.png" alt=""><div><strong>Mist Screen</strong><small>Water · Defense</small></div></div><p>+15% Evasion 2r</p><div class="kb-tech-meta"><span>10 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Water" data-path="Defense" data-resource="Stamina"><div class="kb-tech-head"><img src="../assets/elements/water.png" alt=""><div><strong>Flowing Guard</strong><small>Water · Defense</small></div></div><p>D8 +15% Defense 2r</p><div class="kb-tech-meta"><span>12 Stamina</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Water" data-path="Utility" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/water.png" alt=""><div><strong>Spring Mend</strong><small>Water · Utility</small></div></div><p>H16</p><div class="kb-tech-meta"><span>16 Chakra</span><span>Cooldown: 3</span></div></article>
-<article class="kb-tech" data-entry data-element="Water" data-path="Utility" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/water.png" alt=""><div><strong>Clear Stream</strong><small>Water · Utility</small></div></div><p>Remove one debuff</p><div class="kb-tech-meta"><span>10 Chakra</span><span>Cooldown: 3</span></div></article>
-<article class="kb-tech" data-entry data-element="Water" data-path="Utility" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/water.png" alt=""><div><strong>Still Water</strong><small>Water · Utility</small></div></div><p>+20% Intelligence 2r</p><div class="kb-tech-meta"><span>10 Chakra</span><span>Cooldown: 3</span></div></article>
-<article class="kb-tech" data-entry data-element="Wind" data-path="Offense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/wind.png" alt=""><div><strong>Gale Needle</strong><small>Wind · Offense</small></div></div><p>D14 precision</p><div class="kb-tech-meta"><span>9 Chakra</span><span>Cooldown: 0</span></div></article>
-<article class="kb-tech" data-entry data-element="Wind" data-path="Offense" data-resource="Stamina"><div class="kb-tech-head"><img src="../assets/elements/wind.png" alt=""><div><strong>Razor Step</strong><small>Wind · Offense</small></div></div><p>D17 physical agile</p><div class="kb-tech-meta"><span>12 Stamina</span><span>Cooldown: 1</span></div></article>
-<article class="kb-tech" data-entry data-element="Wind" data-path="Offense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/wind.png" alt=""><div><strong>Crosswind</strong><small>Wind · Offense</small></div></div><p>D12 + enemy -15% Accuracy 2r</p><div class="kb-tech-meta"><span>13 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Wind" data-path="Defense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/wind.png" alt=""><div><strong>Air Veil</strong><small>Wind · Defense</small></div></div><p>+20% Evasion 2r</p><div class="kb-tech-meta"><span>12 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Wind" data-path="Defense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/wind.png" alt=""><div><strong>Slipstream</strong><small>Wind · Defense</small></div></div><p>B10</p><div class="kb-tech-meta"><span>9 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Wind" data-path="Defense" data-resource="Stamina"><div class="kb-tech-head"><img src="../assets/elements/wind.png" alt=""><div><strong>Counterstep</strong><small>Wind · Defense</small></div></div><p>D8 +15% Evasion 2r</p><div class="kb-tech-meta"><span>12 Stamina</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Wind" data-path="Utility" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/wind.png" alt=""><div><strong>Tailwind</strong><small>Wind · Utility</small></div></div><p>+25% Speed 2r</p><div class="kb-tech-meta"><span>10 Chakra</span><span>Cooldown: 3</span></div></article>
-<article class="kb-tech" data-entry data-element="Wind" data-path="Utility" data-resource="Stamina"><div class="kb-tech-head"><img src="../assets/elements/wind.png" alt=""><div><strong>Clear Breath</strong><small>Wind · Utility</small></div></div><p>+20% Accuracy 2r</p><div class="kb-tech-meta"><span>10 Stamina</span><span>Cooldown: 3</span></div></article>
-<article class="kb-tech" data-entry data-element="Wind" data-path="Utility" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/wind.png" alt=""><div><strong>Wind Snare</strong><small>Wind · Utility</small></div></div><p>Enemy -20% Speed 2r</p><div class="kb-tech-meta"><span>10 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Earth" data-path="Offense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/earth.png" alt=""><div><strong>Pebble Shot</strong><small>Earth · Offense</small></div></div><p>D14</p><div class="kb-tech-meta"><span>9 Chakra</span><span>Cooldown: 0</span></div></article>
-<article class="kb-tech" data-entry data-element="Earth" data-path="Offense" data-resource="Stamina"><div class="kb-tech-head"><img src="../assets/elements/earth.png" alt=""><div><strong>Stonebreaker</strong><small>Earth · Offense</small></div></div><p>D19 physical</p><div class="kb-tech-meta"><span>13 Stamina</span><span>Cooldown: 1</span></div></article>
-<article class="kb-tech" data-entry data-element="Earth" data-path="Offense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/earth.png" alt=""><div><strong>Faultline</strong><small>Earth · Offense</small></div></div><p>D12 + enemy -15% Defense 2r</p><div class="kb-tech-meta"><span>14 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Earth" data-path="Defense" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/earth.png" alt=""><div><strong>Stone Wall</strong><small>Earth · Defense</small></div></div><p>B16</p><div class="kb-tech-meta"><span>14 Chakra</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Earth" data-path="Defense" data-resource="Stamina"><div class="kb-tech-head"><img src="../assets/elements/earth.png" alt=""><div><strong>Rooted Stance</strong><small>Earth · Defense</small></div></div><p>+25% Defense 2r</p><div class="kb-tech-meta"><span>12 Stamina</span><span>Cooldown: 3</span></div></article>
-<article class="kb-tech" data-entry data-element="Earth" data-path="Defense" data-resource="Stamina"><div class="kb-tech-head"><img src="../assets/elements/earth.png" alt=""><div><strong>Stone Counter</strong><small>Earth · Defense</small></div></div><p>D9 + B7</p><div class="kb-tech-meta"><span>13 Stamina</span><span>Cooldown: 2</span></div></article>
-<article class="kb-tech" data-entry data-element="Earth" data-path="Utility" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/earth.png" alt=""><div><strong>Grounding</strong><small>Earth · Utility</small></div></div><p>Restore 12 Stamina</p><div class="kb-tech-meta"><span>8 Chakra</span><span>Cooldown: 3</span></div></article>
-<article class="kb-tech" data-entry data-element="Earth" data-path="Utility" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/earth.png" alt=""><div><strong>Fault Sense</strong><small>Earth · Utility</small></div></div><p>+20% Accuracy 2r</p><div class="kb-tech-meta"><span>10 Chakra</span><span>Cooldown: 3</span></div></article>
-<article class="kb-tech" data-entry data-element="Earth" data-path="Utility" data-resource="Chakra"><div class="kb-tech-head"><img src="../assets/elements/earth.png" alt=""><div><strong>Root Mend</strong><small>Earth · Utility</small></div></div><p>H10</p><div class="kb-tech-meta"><span>12 Chakra</span><span>Cooldown: 3</span></div></article>
-</div><p data-empty hidden>No matching techniques.</p></div>
+<style>
+.kb-pathnav{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}.kb-pathnav a{border:2px solid var(--tone);padding:.45rem .8rem;color:var(--md-default-fg-color);font-weight:bold;border-radius:4px}.kb-pathbox{border:2px solid var(--tone);border-radius:5px;margin:1.4rem 0;overflow:hidden;scroll-margin-top:5rem;background:var(--md-default-bg-color)}.kb-pathhead{background:var(--tone);color:white;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:center}.md-typeset .kb-pathhead h2{color:white;margin:0;font-size:1.25rem}.kb-pathhead small{color:white}.kb-pathgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;padding:.75rem}.kb-elementbox{border:1px solid var(--md-default-fg-color--lightest);border-radius:4px;overflow:hidden}.kb-elementhead{display:flex;align-items:center;gap:.5rem;padding:.45rem .65rem;background:var(--md-code-bg-color);border-bottom:2px solid var(--element)}.kb-elementhead img{width:44px;height:44px;object-fit:contain}.md-typeset .kb-elementhead h3{margin:0;font-size:1rem}.kb-technique{padding:.65rem;border-bottom:1px solid var(--md-default-fg-color--lightest)}.kb-technique:last-child{border-bottom:0}.kb-technique p{margin:.25rem 0;font-size:.75rem}.kb-techmeta{display:flex;flex-wrap:wrap;gap:.35rem;font-size:.65rem}.kb-techmeta span{padding:.12rem .35rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:3px}.kb-offense{--tone:#a64d46}.kb-defense{--tone:#456f9c}.kb-utility{--tone:#487b58}@media(max-width:650px){.kb-pathgrid{grid-template-columns:1fr}}
+</style>
+<div class="kb-pathnav"><a class="kb-offense" href="#offense">Offense</a><a class="kb-defense" href="#defense">Defense</a><a class="kb-utility" href="#utility">Utility</a></div>
+
+<section class="kb-pathbox kb-offense" id="offense"><div class="kb-pathhead"><h2>Offense</h2><small>12 techniques</small></div><div class="kb-pathgrid">
+<section class="kb-elementbox" style="--element:#c65e43"><div class="kb-elementhead"><img src="../assets/elements/fire.png" alt=""><h3>Fire</h3></div>
+<article class="kb-technique"><strong>Ember Dart</strong><p>D15</p><div class="kb-techmeta"><span>10 Chakra</span><span>Cooldown: 0</span></div></article>
+<article class="kb-technique"><strong>Cinder Slash</strong><p>D18 physical</p><div class="kb-techmeta"><span>12 Stamina</span><span>Cooldown: 1</span></div></article>
+<article class="kb-technique"><strong>Ash Fang</strong><p>D12 + Burn D3 each round ×2</p><div class="kb-techmeta"><span>14 Chakra</span><span>Cooldown: 2</span></div></article>
+</section>
+<section class="kb-elementbox" style="--element:#5288bd"><div class="kb-elementhead"><img src="../assets/elements/water.png" alt=""><h3>Water</h3></div>
+<article class="kb-technique"><strong>Ripple Lash</strong><p>D14</p><div class="kb-techmeta"><span>9 Chakra</span><span>Cooldown: 0</span></div></article>
+<article class="kb-technique"><strong>Torrent Fist</strong><p>D18 physical</p><div class="kb-techmeta"><span>12 Stamina</span><span>Cooldown: 1</span></div></article>
+<article class="kb-technique"><strong>Cold Current</strong><p>D12 + enemy -20% Speed 2r</p><div class="kb-techmeta"><span>14 Chakra</span><span>Cooldown: 2</span></div></article>
+</section>
+<section class="kb-elementbox" style="--element:#9aa9b9"><div class="kb-elementhead"><img src="../assets/elements/wind.png" alt=""><h3>Wind</h3></div>
+<article class="kb-technique"><strong>Gale Needle</strong><p>D14 precision</p><div class="kb-techmeta"><span>9 Chakra</span><span>Cooldown: 0</span></div></article>
+<article class="kb-technique"><strong>Razor Step</strong><p>D17 physical agile</p><div class="kb-techmeta"><span>12 Stamina</span><span>Cooldown: 1</span></div></article>
+<article class="kb-technique"><strong>Crosswind</strong><p>D12 + enemy -15% Accuracy 2r</p><div class="kb-techmeta"><span>13 Chakra</span><span>Cooldown: 2</span></div></article>
+</section>
+<section class="kb-elementbox" style="--element:#a48450"><div class="kb-elementhead"><img src="../assets/elements/earth.png" alt=""><h3>Earth</h3></div>
+<article class="kb-technique"><strong>Pebble Shot</strong><p>D14</p><div class="kb-techmeta"><span>9 Chakra</span><span>Cooldown: 0</span></div></article>
+<article class="kb-technique"><strong>Stonebreaker</strong><p>D19 physical</p><div class="kb-techmeta"><span>13 Stamina</span><span>Cooldown: 1</span></div></article>
+<article class="kb-technique"><strong>Faultline</strong><p>D12 + enemy -15% Defense 2r</p><div class="kb-techmeta"><span>14 Chakra</span><span>Cooldown: 2</span></div></article>
+</section>
+</div></section>
+
+<section class="kb-pathbox kb-defense" id="defense"><div class="kb-pathhead"><h2>Defense</h2><small>12 techniques</small></div><div class="kb-pathgrid">
+<section class="kb-elementbox" style="--element:#c65e43"><div class="kb-elementhead"><img src="../assets/elements/fire.png" alt=""><h3>Fire</h3></div>
+<article class="kb-technique"><strong>Ember Ward</strong><p>B12</p><div class="kb-techmeta"><span>10 Chakra</span><span>Cooldown: 2</span></div></article>
+<article class="kb-technique"><strong>Coal Stance</strong><p>+20% Defense 2r</p><div class="kb-techmeta"><span>10 Stamina</span><span>Cooldown: 2</span></div></article>
+<article class="kb-technique"><strong>Searing Parry</strong><p>D8 + B6</p><div class="kb-techmeta"><span>12 Stamina</span><span>Cooldown: 2</span></div></article>
+</section>
+<section class="kb-elementbox" style="--element:#5288bd"><div class="kb-elementhead"><img src="../assets/elements/water.png" alt=""><h3>Water</h3></div>
+<article class="kb-technique"><strong>Tidal Guard</strong><p>B14</p><div class="kb-techmeta"><span>12 Chakra</span><span>Cooldown: 2</span></div></article>
+<article class="kb-technique"><strong>Mist Screen</strong><p>+15% Evasion 2r</p><div class="kb-techmeta"><span>10 Chakra</span><span>Cooldown: 2</span></div></article>
+<article class="kb-technique"><strong>Flowing Guard</strong><p>D8 +15% Defense 2r</p><div class="kb-techmeta"><span>12 Stamina</span><span>Cooldown: 2</span></div></article>
+</section>
+<section class="kb-elementbox" style="--element:#9aa9b9"><div class="kb-elementhead"><img src="../assets/elements/wind.png" alt=""><h3>Wind</h3></div>
+<article class="kb-technique"><strong>Air Veil</strong><p>+20% Evasion 2r</p><div class="kb-techmeta"><span>12 Chakra</span><span>Cooldown: 2</span></div></article>
+<article class="kb-technique"><strong>Slipstream</strong><p>B10</p><div class="kb-techmeta"><span>9 Chakra</span><span>Cooldown: 2</span></div></article>
+<article class="kb-technique"><strong>Counterstep</strong><p>D8 +15% Evasion 2r</p><div class="kb-techmeta"><span>12 Stamina</span><span>Cooldown: 2</span></div></article>
+</section>
+<section class="kb-elementbox" style="--element:#a48450"><div class="kb-elementhead"><img src="../assets/elements/earth.png" alt=""><h3>Earth</h3></div>
+<article class="kb-technique"><strong>Stone Wall</strong><p>B16</p><div class="kb-techmeta"><span>14 Chakra</span><span>Cooldown: 2</span></div></article>
+<article class="kb-technique"><strong>Rooted Stance</strong><p>+25% Defense 2r</p><div class="kb-techmeta"><span>12 Stamina</span><span>Cooldown: 3</span></div></article>
+<article class="kb-technique"><strong>Stone Counter</strong><p>D9 + B7</p><div class="kb-techmeta"><span>13 Stamina</span><span>Cooldown: 2</span></div></article>
+</section>
+</div></section>
+
+<section class="kb-pathbox kb-utility" id="utility"><div class="kb-pathhead"><h2>Utility</h2><small>12 techniques</small></div><div class="kb-pathgrid">
+<section class="kb-elementbox" style="--element:#c65e43"><div class="kb-elementhead"><img src="../assets/elements/fire.png" alt=""><h3>Fire</h3></div>
+<article class="kb-technique"><strong>Kindle</strong><p>+20% Offense 2r</p><div class="kb-techmeta"><span>10 Chakra</span><span>Cooldown: 3</span></div></article>
+<article class="kb-technique"><strong>Hearth Breath</strong><p>Restore 12 Stamina</p><div class="kb-techmeta"><span>8 Chakra</span><span>Cooldown: 3</span></div></article>
+<article class="kb-technique"><strong>Ash Haze</strong><p>Enemy -15% Accuracy 2r</p><div class="kb-techmeta"><span>10 Chakra</span><span>Cooldown: 2</span></div></article>
+</section>
+<section class="kb-elementbox" style="--element:#5288bd"><div class="kb-elementhead"><img src="../assets/elements/water.png" alt=""><h3>Water</h3></div>
+<article class="kb-technique"><strong>Spring Mend</strong><p>H16</p><div class="kb-techmeta"><span>16 Chakra</span><span>Cooldown: 3</span></div></article>
+<article class="kb-technique"><strong>Clear Stream</strong><p>Remove one debuff</p><div class="kb-techmeta"><span>10 Chakra</span><span>Cooldown: 3</span></div></article>
+<article class="kb-technique"><strong>Still Water</strong><p>+20% Intelligence 2r</p><div class="kb-techmeta"><span>10 Chakra</span><span>Cooldown: 3</span></div></article>
+</section>
+<section class="kb-elementbox" style="--element:#9aa9b9"><div class="kb-elementhead"><img src="../assets/elements/wind.png" alt=""><h3>Wind</h3></div>
+<article class="kb-technique"><strong>Tailwind</strong><p>+25% Speed 2r</p><div class="kb-techmeta"><span>10 Chakra</span><span>Cooldown: 3</span></div></article>
+<article class="kb-technique"><strong>Clear Breath</strong><p>+20% Accuracy 2r</p><div class="kb-techmeta"><span>10 Stamina</span><span>Cooldown: 3</span></div></article>
+<article class="kb-technique"><strong>Wind Snare</strong><p>Enemy -20% Speed 2r</p><div class="kb-techmeta"><span>10 Chakra</span><span>Cooldown: 2</span></div></article>
+</section>
+<section class="kb-elementbox" style="--element:#a48450"><div class="kb-elementhead"><img src="../assets/elements/earth.png" alt=""><h3>Earth</h3></div>
+<article class="kb-technique"><strong>Grounding</strong><p>Restore 12 Stamina</p><div class="kb-techmeta"><span>8 Chakra</span><span>Cooldown: 3</span></div></article>
+<article class="kb-technique"><strong>Fault Sense</strong><p>+20% Accuracy 2r</p><div class="kb-techmeta"><span>10 Chakra</span><span>Cooldown: 3</span></div></article>
+<article class="kb-technique"><strong>Root Mend</strong><p>H10</p><div class="kb-techmeta"><span>12 Chakra</span><span>Cooldown: 3</span></div></article>
+</section>
+</div></section>
 
 Basic Strike is the universal fallback, with no resource cost or cooldown.
