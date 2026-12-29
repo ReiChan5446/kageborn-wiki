@@ -1,0 +1,43 @@
+site_name: Kageborn Wiki
+site_description: Official player knowledge base — development edition
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - tables
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - World lore: lore.md
+  - Four Villages: villages.md
+  - World and travel: world.md
+  - Elemental mastery: elements.md
+  - Combat and loadouts: combat.md
+  - Starter techniques: techniques.md
+  - Training and progression: progression.md
+  - PvP and defeat: pvp.md
+  - Kami and blessings: kami.md
+  - Community and rogues: community.md
+  - Economy and professions: economy.md
+  - World bosses: events.md
+  - Fair play: rules.md
+  - FAQ: faq.md
