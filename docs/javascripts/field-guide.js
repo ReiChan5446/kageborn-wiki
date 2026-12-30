@@ -40,34 +40,56 @@
   }
   function catalogue(tools) {
     const search = tools.querySelector('input')
-    const selectors = Array.from(tools.querySelectorAll('select'))
-    const paths = Array.from(document.querySelectorAll('.kb-pathbox'))
-    const entries = Array.from(document.querySelectorAll('.kb-technique'))
+    const [element, pool] = tools.querySelectorAll('select')
+    const list = document.querySelector('.kb-jutsu-list')
+    if (!list) return
+    const groups = [...list.querySelectorAll('details')]
+    const cards = [...list.querySelectorAll('.kb-jutsu')]
+    let previous = null
     function update() {
       const q = search.value.trim().toLowerCase()
-      entries.forEach(card=>{
-        card.hidden = !card.textContent.toLowerCase().includes(q) ||
-          selectors.some((s,i)=>s.value!=='All' && card.dataset[['element','rank','pool'][i]]!==s.value)
-      })
-      for (const path of paths) {
-        path.querySelectorAll('.kb-elementbox').forEach(box=>{box.hidden=!box.querySelector('article:not([hidden])')})
-        const n = path.querySelectorAll('article:not([hidden])').length
-        path.hidden = n===0
-        path.querySelector('small').textContent = n+(n===1?' technique':' techniques')
-        document.querySelector('.kb-pathnav a[href="#'+path.id+'"]').hidden = path.hidden
+      const filtering = q || element.value !== 'All' || pool.value !== 'All'
+      if (filtering && !previous) previous = new Set(groups.filter(g=>g.open))
+      for (const card of cards) {
+        const text = card.querySelector('strong').textContent+' '+card.querySelector('p').textContent
+        card.hidden = !text.toLowerCase().includes(q) ||
+          (element.value !== 'All' && element.value !== card.dataset.element) ||
+          (pool.value !== 'All' && pool.value !== card.dataset.pool)
       }
-      const n = entries.filter(c=>!c.hidden).length
-      tools.querySelector('[data-count]').textContent = n?n+' of '+entries.length+' techniques':'No matches. Reset the filters to see all techniques.'
+      for (const group of groups) {
+        const n = group.querySelectorAll('article:not([hidden])').length
+        group.hidden = !n
+        group.querySelector('summary small').textContent = n+' jutsu'
+        if (filtering) group.open = !!n
+        else if (previous) group.open = previous.has(group)
+      }
+      if (!filtering) previous = null
+      const n = cards.filter(c=>!c.hidden).length
+      tools.querySelector('[data-count]').textContent = n ? n+' of '+cards.length+' jutsu' : 'No matches. Try another name or reset.'
     }
-    tools.addEventListener('input',update)
-    tools.addEventListener('change',update)
-    tools.querySelector('button').addEventListener('click',()=>{
+    function reveal() {
+      const target = document.getElementById(location.hash.slice(1))
+      if (!groups.includes(target)) return
+      const parent = target.closest('.kb-style')
+      if (parent) parent.open = true
+      target.open = true
+      target.scrollIntoView({block:'start'})
+    }
+    search.addEventListener('input',update)
+    for (const select of [element,pool]) select.addEventListener('change',update)
+    tools.querySelector('[data-reset]').addEventListener('click',()=>{
       search.value=''
-      selectors.forEach(s=>s.value='All')
+      element.value=pool.value='All'
       update()
     })
-    update()
+    tools.querySelector('[data-fold]').addEventListener('click',()=>{
+      for (const group of groups) group.open=false
+      previous=null
+    })
     tools.hidden=false
+    update()
+    window.addEventListener('hashchange',reveal)
+    if (location.hash) reveal()
   }
   function init() {
     for(const [selector,start] of [['[data-locator]',locator],['[data-tech-tools]',catalogue]]) {
