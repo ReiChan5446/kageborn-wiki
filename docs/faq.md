@@ -4,13 +4,13 @@
 
 Yes. Your village and your [first affinity](elements.md) are separate choices. Additional schools are planned.
 
-## Why am I still Rank D at level 6?
+## Why am I still Rank D at level 7?
 
 Levels come from XP. Promotion requires a passed exam. Open **Missions** and compare your progress with the [entry checklist](exams.md).
 
 ## Why did I earn no Sen?
 
-The first six completed missions each UTC day pay Sen by default. Check the board's remaining count. A loss or abandoned mission pays nothing.
+The first five completed missions each UTC day pay Sen by default. Check the board's remaining count. A loss or abandoned mission pays nothing.
 
 ## Why did my technique earn no mastery?
 
@@ -26,8 +26,8 @@ Other players with access can still attack or rob you if eligible. [Rank D prote
 
 ## Does losing delete my character?
 
-No. Defeat is temporary. Losing an examiner fight also preserves the fee and completed stages.
+No. Defeat is temporary. Losing an examiner fight also preserves completed stages. Entry is free.
 
 ## Is this the released game?
 
-This wiki covers the development build. Test balance can change. No launch date is announced here.
+This wiki covers the closed alpha. Test balance can change. No launch date is announced here.

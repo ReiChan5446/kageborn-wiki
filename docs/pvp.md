@@ -9,11 +9,11 @@ Seeing someone in Scout means they're visible to you. **Attack** and **Rob** req
 
 Village access controls who can enter and see the interior. An eligible player sharing your tile can still attack or rob you inside. A safe-zone label matters for training and mission check-ins. It doesn't guarantee immunity.
 
-Harming fellow villagers can affect your conduct, prices and healing. Repeated offenses can lead to detention. A failed pickpocket attempt can turn into combat.
+Harming fellow villagers can affect your conduct, prices and healing. Repeated offenses can lead to detention. See [public conduct and village honor](profile.md#conduct-and-village-honor). A failed pickpocket attempt can turn into combat.
 
 ## Sparring
 
-Sparring is practice. It can be available within Scout range even when you don't share a tile. Village affiliation and territory still matter. Spars give **no XP, stat gains or technique mastery**.
+Sparring is practice. It can be available within Scout range even when you don't share a tile. Open **World → Combat → Friendly Spar** and search for an eligible partner. Inside a village you must be mutual allies. Spars give **no XP, stat gains or technique mastery**.
 
 ## After a fight
 

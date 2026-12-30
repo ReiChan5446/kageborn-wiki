@@ -87,6 +87,11 @@ For example, **124, 125** is southwest. One step east to **125, 125** puts you i
 
 ## Scout and exploration
 
+**Village** appears in the menu only while you are inside a village. Open **World → Combat** for sparring. Scout keeps Attack and Rob beside the character’s name, SF and location. A green portrait border marks an ally. The symbol identifies the village.
+
+Read locations from **world → region → zone → district → landmark**. A village is a landmark. Check the weather icon for local conditions. In a dungeon, explored tiles can stay visible or fade back into fog when you move away, depending on the map.
+
+
 Check **Scout** before stepping onto an occupied tile. Outside a village, the vision label tells you how far you can see. Inside, **Entire village** covers that interior. Select a portrait to inspect a profile. Distance and Strength Factor (SF) help you compare nearby characters. Seeing someone in Scout doesn’t guarantee that you can attack them.
 
 

@@ -24,3 +24,15 @@ Check who won, then review the log for resource spending, misses, damage, healin
 **Strength Factor (SF)** gives a rough comparison. It can't predict the winner of a particular matchup. For practice without progression rewards, arrange a [spar](pvp.md).
 
 [Browse all techniques](techniques.md) · [Elemental matchups](elements.md)
+
+## Practice without spending resources
+
+Open **World → Combat**. Choose the practice mode that matches your question.
+
+| Mode | Try this |
+| --- | --- |
+| Friendly Spar | Search visible eligible players and use the shield on their card. Inside villages you must be mutual allies. |
+| Training Dummy | Expand the panel, configure the opponent and test your saved jutsu at full HP, Chakra and Stamina. Change one setting at a time. |
+| NPC rematch | Pick a previous encounter to compare a new loadout against a familiar opponent. |
+
+These modes award no stat XP, rank practice or mastery. For a live attack or robbery, use [Scout](pvp.md).

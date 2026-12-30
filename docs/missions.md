@@ -21,8 +21,8 @@ These are default test values. A Rank D delivery is the **Delivery** button besi
 
 ## What counts today?
 
-- **Sen** comes from your first six successful missions each day. Lower ranks pay their own rate and use a paid completion.
-- **Exam credit** comes only from your current rank. A successful current-rank mission still counts after your paid completions run out.
+- **Sen** comes from your first five successful missions each day. Lower ranks pay their own rate and use a paid completion.
+- **Exam credit** requires a paid mission at your current rank. Finish these before taking lower-rank work. After five payouts, further missions give no exam credit that day.
 - **Technique mastery** has a separate limit of 12 qualifying fights per day across missions, NPC encounters and PvP. Deliveries don't use a mastery fight.
 - Both daily limits reset at **00:00 UTC**. Use the UTC clock in the game header.
 

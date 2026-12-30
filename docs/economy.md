@@ -1,10 +1,10 @@
 # Economy and professions
 
-Your wallet tracks **Sen**, **Essences** and **Moonstones**. Sen pays for training, techniques and rank exams. Essences are the exchange currency. Moonstones are the premium currency.
+Your wallet tracks **Sen**, **Essences** and **Moonstones**. Sen pays for training and techniques. Essences are the exchange currency. Moonstones are the premium currency.
 
 ## Plan your first promotion
 
-Six paid Rank D missions earn **240 Sen** at the default rate. Upgrading one starter from level 1 to 3 costs 60 Sen in total. The C exam costs 100 Sen. That leaves **80 Sen** from those missions before your promotion reward.
+Five paid D missions earn **200 Sen**. Upgrading one starter from level 1 to 3 costs 5 mastery and 6 Sen. The C exam is free, so you keep **194 Sen** if you spend nothing else.
 
 | Expense | Default Sen cost |
 | --- | ---: |
@@ -19,4 +19,4 @@ You earn one free technique with each rank exam. Upgrades require mastery as wel
 
 Trading, crafting and gathering remain in development. Exchange rules and marketplace prices are still open.
 
-[Training fees](progression.md) · [Technique upgrades](techniques.md) · [Exam fees and rewards](exams.md)
+[Training fees](progression.md) · [Technique upgrades](techniques.md) · [Exam requirements and rewards](exams.md)

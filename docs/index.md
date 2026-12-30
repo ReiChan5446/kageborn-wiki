@@ -8,8 +8,8 @@ Kageborn is an original persistent multiplayer browser RPG set in a Japanese-ins
 
 You can pursue combat, exploration, community or roleplay. Your ancestry does not determine your power.
 
-!!! note "Development edition"
-    Travel and progression guides follow the December 2026 development build through patch 126. Prices, limits and rewards are test defaults. Check the game for current values.
+!!! note "Closed alpha"
+    December 2026. This guide covers the playable systems through patch 152. Prices, limits and rewards are test defaults. Check the game for current values.
 
 Start with [Getting started](getting-started.md), then discover the [Four Villages](villages.md) and [Elemental mastery](elements.md).
 
@@ -27,7 +27,7 @@ Start with [Getting started](getting-started.md), then discover the [Four Villag
 <div class="kb-grid">
 <a class="kb-card kb-guide" href="missions/"><img class="kb-icon" src="assets/icons/missions.png" alt=""><div><strong>Missions</strong><p>Choose a route and earn Sen</p></div></a>
 <a class="kb-card kb-guide" href="exams/"><img class="kb-icon" src="assets/icons/training.png" alt=""><div><strong>Rank exams</strong><p>Check your next promotion</p></div></a>
-<a class="kb-card kb-guide" href="techniques/"><img class="kb-icon" src="assets/icons/awakening.png" alt=""><div><strong>36 starter jutsu</strong><p>Browse by style and element</p></div></a>
+<a class="kb-card kb-guide" href="techniques/"><img class="kb-icon" src="assets/icons/awakening.png" alt=""><div><strong>72 jutsu</strong><p>Find a move by rank, style or element</p></div></a>
 <a class="kb-card kb-guide" href="world/"><img class="kb-icon" src="assets/icons/travel.png" alt=""><div><strong>World atlas</strong><p>See village gates, weather and regions</p></div></a>
 </div>
 
@@ -39,6 +39,7 @@ Start with [Getting started](getting-started.md), then discover the [Four Villag
 <a class="kb-card kb-guide" href="progression/"><img class="kb-icon" src="assets/icons/training.png" alt=""><div><strong>Training and progression</strong></div></a>
 <a class="kb-card kb-guide" href="world/"><img class="kb-icon" src="assets/icons/travel.png" alt=""><div><strong>World and travel</strong></div></a>
 <a class="kb-card kb-guide" href="kami/"><img class="kb-icon" src="assets/icons/awakening.png" alt=""><div><strong>Kami and blessings</strong></div></a>
+<a class="kb-card kb-guide" href="profile/"><img class="kb-icon" src="assets/potatorazzi.png" alt=""><div><strong>Profile and wardrobe</strong><p>Appearance, records and village honor</p></div></a>
 <a class="kb-card kb-guide" href="community/"><img class="kb-icon" src="assets/icons/clan.png" alt=""><div><strong>Community</strong></div></a>
 <a class="kb-card kb-guide" href="economy/"><img class="kb-icon" src="assets/icons/sen.png" alt=""><div><strong>Economy</strong></div></a>
 <a class="kb-card kb-guide" href="events/"><img class="kb-icon" src="assets/icons/missions.png" alt=""><div><strong>World events</strong></div></a>

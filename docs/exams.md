@@ -1,47 +1,30 @@
 # Rank exams
 
-Open **Missions** and scroll to the exam checklist. Meet every requirement, choose an elemental affinity and press **Pay fee & begin**. The fee covers all attempts at that exam.
+Open **Missions** and choose your next exam. Pick an affinity first. Reaching the level alone does not promote you.
 
 ## Entry checklist
 
 | Requirement | D → C | C → B | B → A |
 | --- | ---: | ---: | ---: |
-| Character level | 6 | 13 | 27 |
-| Two different stats, each at least | 250 | 1,300 | 5,800 |
-| Maximum Chakra and maximum Stamina, each | 150 | 500 | 1,500 |
-| Techniques in your school | 1 at Lv 3 | 2 at Lv 5 | 3 at Lv 8 |
-| Completed missions of your current rank | 6 | 25 | 80 |
-| One-time fee in Sen | 100 | 1,000 | 5,000 |
+| Level | 7 | 26 | 53 |
+| Total XP for that level | 3,150 | 48,750 | 206,700 |
+| Maximum Chakra and Stamina, each | 175 | 750 | 1,900 |
+| Rank practice | 300 | 3,500 | 18,000 |
+| Paid missions at your current rank | 18 | 150 | 700 |
+| Minimum reward days from missions alone | 4 | 30 | 140 |
 
-Maximum pools count even when partly empty. A level 5 technique counts as **one** technique for the C → B exam. You'll need a second one at that level.
+Partly empty pools still qualify. There is no entry fee or mandatory jutsu level. [Paid missions](missions.md) and practice can progress together. Your first 12 eligible fights per UTC day award 10 practice for a win or 6 otherwise.
 
 ## The three stages
 
-| Stage | C exam | B exam | A exam |
-| --- | --- | --- | --- |
-| Journey | Deliver a sealed scroll in the wilderness | Visit two indicated quadrants | Northwest → Northeast → Southeast → Southwest |
-| Trial | Win 1 NPC fight | Win 2 NPC fights | Win 3 NPC fights |
-| Examiner | Beat the C examiner | Beat the B examiner | Beat the A examiner |
-
-**Journey.** Leave the village and use **Check in** at each stop in order. All stops require an accessible world tile outside safe zones. The [world guide](world.md) explains the coordinate boundaries.
-
-**Trial.** Win against NPCs on the map or in combat missions after the final check-in. Press **Refresh** on the board to see your wins. Deliveries and spars don't qualify.
-
-**Examiner.** Select your free technique before pressing **Face examiner**. Your character starts this fight with full HP, Chakra and Stamina. Check your PvE preset before committing.
-
-!!! tip "If you lose or draw"
-    Wait one hour and retry the examiner. Your journey, trial and entry fee carry over. You can train or improve your loadout while you wait.
+1. **Journey** — Follow the exam route and check in outside safe zones. For C, visit one valid world tile. For B, visit both indicated quadrants. For A, complete all four in order.
+2. **Trial** — After the journey, win 0, 2 or 3 qualifying PvE fights for C, B or A respectively. Earlier wins do not count.
+3. **Examiner** — Check your PvE loadout and select your new-rank technique gift. You start the exam fight with full resources. If you lose, your completed stages stay saved. Retry the C exam immediately or wait 60 minutes for B or A.
 
 ## Promotion rewards
 
-| New rank | Sen | Extra maximum Chakra and Stamina, each | HP at minimum entry level |
-| --- | ---: | ---: | ---: |
-| C | 200 | +25 | 200 |
-| B | 1,000 | +50 | 500 |
-| A | 4,000 | +100 | 1,200 |
-
-Each promotion also raises your [training caps](progression.md) and grants one free [technique](techniques.md) of the new rank. Mission progress starts fresh for the new rank. Values shown are development defaults.
+You receive one free [jutsu](techniques.md) of the new rank and higher [training caps](progression.md). Practice and current-rank mission progress start fresh. Promotion grants no extra Sen or instant pool increase.
 
 ## Rank S and the Kage office
 
-S is the village leadership title above A. The eligibility checklist requires Rank A, level 45, 30 days of citizenship in that village and no active wanted status. Meeting the checklist doesn't appoint you automatically. S has the same caps as A. Leaving office returns you to A.
+S is a village leadership position. You need A, level 60, 30 days of citizenship in the village and no active wanted status. Appointment is separate. S shares A caps. Leaving office returns you to A.

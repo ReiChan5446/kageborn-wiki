@@ -34,6 +34,7 @@ markdown_extensions:
 nav:
 - Home: index.md
 - Getting started: getting-started.md
+- Profile and wardrobe: profile.md
 - World lore: lore.md
 - Four Villages: villages.md
 - World and travel: world.md
