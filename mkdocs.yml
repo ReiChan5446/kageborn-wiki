@@ -56,3 +56,4 @@ extra_css:
 extra_javascript:
 - javascripts/catalogue.js
 - javascripts/field-guide.js
+- javascripts/atlas.js

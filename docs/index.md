@@ -28,7 +28,7 @@ Start with [Getting started](getting-started.md), then discover the [Four Villag
 <a class="kb-card kb-guide" href="missions/"><img class="kb-icon" src="assets/icons/missions.png" alt=""><div><strong>Missions</strong><p>Choose a route and earn Sen</p></div></a>
 <a class="kb-card kb-guide" href="exams/"><img class="kb-icon" src="assets/icons/training.png" alt=""><div><strong>Rank exams</strong><p>Check your next promotion</p></div></a>
 <a class="kb-card kb-guide" href="techniques/"><img class="kb-icon" src="assets/icons/awakening.png" alt=""><div><strong>36 starter jutsu</strong><p>Browse by style and element</p></div></a>
-<a class="kb-card kb-guide" href="world/"><img class="kb-icon" src="assets/icons/travel.png" alt=""><div><strong>Quadrant finder</strong><p>Find entrances and checkpoints</p></div></a>
+<a class="kb-card kb-guide" href="world/"><img class="kb-icon" src="assets/icons/travel.png" alt=""><div><strong>World atlas</strong><p>See village gates, weather and regions</p></div></a>
 </div>
 
 ## Explore the wiki
