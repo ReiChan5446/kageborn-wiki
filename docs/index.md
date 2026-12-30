@@ -9,7 +9,7 @@ Kageborn is an original persistent multiplayer browser RPG set in a Japanese-ins
 You can pursue combat, exploration, community or roleplay. Your ancestry does not determine your power.
 
 !!! note "Development edition"
-    This wiki describes the current design direction, not a verified list of live features. Mechanics, values and availability may change during development. Pages explicitly identify future content and provisional balance where relevant.
+    Travel and progression guides follow the December 2026 development build through patch 126. Prices, limits and rewards are test defaults. Check the game for current values.
 
 Start with [Getting started](getting-started.md), then discover the [Four Villages](villages.md) and [Elemental mastery](elements.md).
 
@@ -20,6 +20,15 @@ Start with [Getting started](getting-started.md), then discover the [Four Villag
 <a class="kb-card" href="villages/"><img src="assets/landscapes/mizumi.webp" alt="Mizumi"><div><strong>Mizumi</strong><p>Water village</p></div></a>
 <a class="kb-card" href="villages/"><img src="assets/landscapes/kazehara.webp" alt="Kazehara"><div><strong>Kazehara</strong><p>Wind village</p></div></a>
 <a class="kb-card" href="villages/"><img src="assets/landscapes/iwayama.webp" alt="Iwayama"><div><strong>Iwayama</strong><p>Earth village</p></div></a>
+</div>
+
+## Plan your next move
+
+<div class="kb-grid">
+<a class="kb-card kb-guide" href="missions/"><img class="kb-icon" src="assets/icons/missions.png" alt=""><div><strong>Missions</strong><p>Choose a route and earn Sen</p></div></a>
+<a class="kb-card kb-guide" href="exams/"><img class="kb-icon" src="assets/icons/training.png" alt=""><div><strong>Rank exams</strong><p>Check your next promotion</p></div></a>
+<a class="kb-card kb-guide" href="techniques/"><img class="kb-icon" src="assets/icons/awakening.png" alt=""><div><strong>72 techniques</strong><p>Filter by rank, school and cost</p></div></a>
+<a class="kb-card kb-guide" href="world/"><img class="kb-icon" src="assets/icons/travel.png" alt=""><div><strong>Quadrant finder</strong><p>Find entrances and checkpoints</p></div></a>
 </div>
 
 ## Explore the wiki

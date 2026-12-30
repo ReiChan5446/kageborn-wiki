@@ -39,8 +39,10 @@ nav:
 - World and travel: world.md
 - Elemental mastery: elements.md
 - Combat and loadouts: combat.md
-- Starter techniques: techniques.md
+- Technique catalogue: techniques.md
 - Training and progression: progression.md
+- Missions: missions.md
+- Rank exams: exams.md
 - PvP and defeat: pvp.md
 - Kami and blessings: kami.md
 - Community and rogues: community.md
@@ -53,3 +55,4 @@ extra_css:
 - stylesheets/kageborn.css
 extra_javascript:
 - javascripts/catalogue.js
+- javascripts/field-guide.js

@@ -24,30 +24,7 @@ Forests, fertile valleys, stone walls and mountain paths evoke resilience, stewa
 These cultural descriptions are worldbuilding, not a guarantee that every described facility or profession is playable.
 
 ## Citizenship
-Your village does not restrict your first element. Matching patron traditions are intended to improve elemental training. Own and allied villages provide protected areas; neutral and enemy villages restrict entry and visibility. Changing citizenship is intended to involve leaving your current affiliation and approaching the destination village as a rogue. Recruitment procedures are not finalized.
 
-## Village concept art
+Your village doesn't restrict your first element. Citizens can enter their own and allied villages. Neutral and hostile interiors restrict access and visibility. Rogues may see a Join action at an entrance. Village access alone doesn't prevent [PvP or robbery](pvp.md).
 
-### Kazan
-
-![Kazan concept layout](assets/maps/kazan.png)
-
-*Concept artwork; not a current world map.*
-
-### Mizumi
-
-![Mizumi concept layout](assets/maps/mizumi.png)
-
-*Concept artwork; not a current world map.*
-
-### Kazehara
-
-![Kazehara concept layout](assets/maps/kazehara.png)
-
-*Concept artwork; not a current world map.*
-
-### Iwayama
-
-![Iwayama concept layout](assets/maps/iwayama.png)
-
-*Concept artwork; not a current world map.*
+Use the [world coordinate finder](world.md) to locate all four entrances. Inside, select Exit for the nearest gate or a compass direction for a particular one. For the village leadership checklist, see [Rank S](exams.md).

@@ -16,4 +16,8 @@ The advantage cycle is the initial combat design. Exact modifiers are subject to
 - **Defensive:** barriers, protection and counterattacks.
 - **Utility:** healing, resource recovery, buffs and disruption.
 
-Every element supports all three paths. Matching village or clan patronage is intended to accelerate training in an already unlocked element, not unlock it automatically. Learning several elements involves an opportunity cost in training time.
+Every school has nine free starters and nine rank techniques spread across these paths. You can combine paths in a single preset. Village and clan training bonuses are still a design goal.
+
+**Element training** raises your elemental stat and spends both Chakra and Stamina. **Technique mastery** belongs to a specific move and comes from using it in eligible fights.
+
+[Browse the catalogue](techniques.md) · [Compare training costs](progression.md)

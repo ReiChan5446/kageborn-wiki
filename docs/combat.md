@@ -1,17 +1,26 @@
 # Combat and loadouts
 
-![Kageborn landscape](assets/landscapes/kazehara.webp){ .kb-banner }
+![Kazehara landscape](assets/landscapes/kazehara.webp){ .kb-banner }
 
-*Approved design; implementation and release balance are not verified here.*
+Kageborn uses turn-based combat. Live encounters support automatic and manual play. Mission and examiner fights resolve automatically from your PvE setup.
 
-Combat is automatic and turn-based. Your preparation determines which techniques your character attempts. Speed influences action order. Techniques may require Chakra or Stamina and may have cooldowns or conditions. If no equipped technique can be used, Basic Strike provides a fallback.
+## Build a loadout
 
-## Presets
-The initial design provides three saved, nameable presets, each with four active technique slots in priority order. General is the fallback; PvE and PvP rules allow context-specific builds. PvP rules may consider opponent element or style. Exact overlapping-rule priority remains provisional.
+Learn a move in **Techniques**, add it to a preset and save. You start with three preset slots. Each holds up to four moves in priority order.
 
-## Reading a battle
-The battle log is designed to show actual damage, healing, buffs, debuffs, barriers, absorbed damage and the outcome. Barrier creation and absorption are visually distinct, as are healing and positive buffs. Review your log to improve your build.
+- **General** is the fallback when no other preset matches.
+- **PvE** lets you prepare a separate rotation for NPCs, missions and examiners.
+- **PvP** lets you adapt to players. Matchup rules can consider the opponent's element and playstyle.
 
-The first balance design has no critical hits and uses small damage variation. Closing a tab is not intended to cancel an already committed encounter.
+In automatic play the first usable move wins. The game skips moves that are on cooldown, unaffordable or waiting for their HP condition. If no move is available, you use **Basic Strike**.
 
-See the [starter technique catalogue](techniques.md) for the initial test roster.
+!!! tip "Why does my second attack never fire?"
+    A zero-cooldown attack at the top can consume every turn while you have resources. Try placing a stronger cooldown move first and the reliable attack last. Set an HP condition for your heal.
+
+## Read the result
+
+Check who won, then review the log for resource spending, misses, damage, healing and status effects. A barrier forms first and absorbs damage when hit. A heal restores lost HP. Speed influences action order. Burn resolves in speed order and stops at the first defeat.
+
+**Strength Factor (SF)** gives a rough comparison. It can't predict the winner of a particular matchup. For practice without progression rewards, arrange a [spar](pvp.md).
+
+[Browse all techniques](techniques.md) · [Elemental matchups](elements.md)
